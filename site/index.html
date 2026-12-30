@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eris Registry — ErisScript Packages</title>
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <img src="icon.svg" alt="ErisScript" width="40" height="40" />
+        <div>
+          <span class="brand-name">Eris Registry</span>
+          <span class="brand-sub">Official ErisScript Package Index</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="https://github.com/sofia-gros/erisscript" target="_blank" rel="noreferrer">ErisScript</a>
+        <a href="https://github.com/sofia-gros/eris-registry/blob/main/CONTRIBUTING.md" target="_blank" rel="noreferrer">Publish a Package</a>
+        <a href="data/index.json" target="_blank" rel="noreferrer">index.json</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Discover ErisScript packages</h1>
+      <p class="hero-copy">
+        Static, Git-verified registry powered by GitHub Releases &amp; Pages.
+        Install any package directly with <code>eris install &lt;name&gt;</code>.
+      </p>
+      <div class="search-box">
+        <input id="search-input" type="search" placeholder="Search packages by name, description, or keyword…" autocomplete="off" />
+        <span id="pkg-count" class="count-pill">0 packages</span>
+      </div>
+    </section>
+
+    <section id="results" class="results-grid" aria-live="polite"></section>
+
+    <section id="empty-state" class="empty-state" hidden>
+      <h2>No matching packages yet</h2>
+      <p>
+        Submit the first package via Pull Request to
+        <a href="https://github.com/sofia-gros/eris-registry" target="_blank" rel="noreferrer">eris-registry</a>.
+      </p>
+      <pre><code>packages/&lt;first-char&gt;/&lt;name&gt;.json</code></pre>
+    </section>
+
+    <dialog id="detail-modal" class="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="m-name"></h2>
+          <span id="m-latest" class="version-badge"></span>
+        </div>
+        <button id="m-close" class="icon-btn" aria-label="Close">×</button>
+      </div>
+      <p id="m-desc" class="modal-desc"></p>
+      <div class="install-bar">
+        <code id="m-cmd"></code>
+        <button id="m-copy" class="btn-primary">Copy</button>
+      </div>
+      <div id="m-meta" class="modal-meta"></div>
+      <div id="m-keywords" class="tag-row"></div>
+      <h3>Versions</h3>
+      <div id="m-versions" class="versions-list"></div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>ErisScript Registry · Verified via GitHub Actions &amp; SHA-256 checksums</span>
+    </div>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
