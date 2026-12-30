@@ -2,7 +2,7 @@
 
 Official package registry & index for **ErisScript** (`eris install <pkg>` / `eris search <query>`).
 
-> **Note (Org Transfer)**: This repository is designed to live alongside `erisscript` under the ErisScript GitHub Organization (currently hosted under `sofia-gros/eris-registry`). After creating the organization, transfer both repositories together. ErisScript CLI supports overriding the registry via `ERIS_REGISTRY_REPO` or `ERIS_REGISTRY_URL`.
+> **Official Site**: Browse docs, examples, and packages together on the [ErisScript Official Website](https://erisscript.github.io/#registry) (also hosted at `https://erisscript.github.io/eris-registry/`). Both `erisscript` and `eris-registry` live under the [`ErisScript`](https://github.com/ErisScript) GitHub Organization. ErisScript CLI supports overriding the registry via `ERIS_REGISTRY_REPO` or `ERIS_REGISTRY_URL`.
 
 ## Architecture
 

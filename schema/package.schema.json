@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/sofia-gros/eris-registry/schema/package.schema.json",
+  "$id": "https://github.com/ErisScript/eris-registry/schema/package.schema.json",
   "title": "ErisScript Registry Package Metadata",
   "type": "object",
   "required": ["name", "description", "repository", "license", "authors", "keywords", "latest", "versions"],
