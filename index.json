@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 1,
+  "count": 2,
   "packages": [
     {
       "name": "eris-wgpu",
@@ -21,6 +21,29 @@
       "latest": "0.1.0",
       "versionCount": 1,
       "path": "packages/e/eris-wgpu.json"
+    },
+    {
+      "name": "eriten",
+      "description": "Ebiten v2-compatible 2D game engine for ErisScript powered by eris-wgpu (WebGPU).",
+      "repository": "https://github.com/ErisScript/eriten",
+      "license": "MIT",
+      "authors": [
+        "ErisScript Organization"
+      ],
+      "keywords": [
+        "game",
+        "2d",
+        "ebiten",
+        "wgpu",
+        "eris-wgpu",
+        "graphics",
+        "text",
+        "vector",
+        "audio"
+      ],
+      "latest": "0.1.0",
+      "versionCount": 1,
+      "path": "packages/e/eriten.json"
     }
   ]
 }
