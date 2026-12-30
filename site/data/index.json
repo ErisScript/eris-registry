@@ -1,5 +1,26 @@
 {
   "schemaVersion": 1,
-  "count": 0,
-  "packages": []
+  "count": 1,
+  "packages": [
+    {
+      "name": "eris-wgpu",
+      "description": "WebGPU (wgpu-native) 2D GPU rendering library for ErisScript.",
+      "repository": "https://github.com/ErisScript/eris-wgpu",
+      "license": "MIT",
+      "authors": [
+        "ErisScript Organization"
+      ],
+      "keywords": [
+        "wgpu",
+        "webgpu",
+        "graphics",
+        "2d",
+        "gpu",
+        "rendering"
+      ],
+      "latest": "0.1.0",
+      "versionCount": 1,
+      "path": "packages/e/eris-wgpu.json"
+    }
+  ]
 }
