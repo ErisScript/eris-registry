@@ -19,7 +19,7 @@
       <a class="brand" href="#home" data-route="home" aria-label="ErisScript Home">
         <img class="brand-icon" src="assets/erisscript-icon.svg" alt="ErisScript" width="34" height="34" />
         <span class="brand-title">ErisScript</span>
-        <span class="brand-ver">v1.3.0</span>
+        <span class="brand-ver">v1.3.1</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
@@ -63,7 +63,7 @@
                 <img class="hero-logo" src="assets/erisscript-icon.png" alt="ErisScript Logo" width="64" height="64" />
                 <div>
                   <div class="hero-eyebrow" data-i18n="hero.eyebrow">ErisScript Official Site</div>
-                  <div class="hero-subline">v1.3.0 · All-in-One · Zero Rust</div>
+                  <div class="hero-subline">v1.3.1 · All-in-One · Zero Rust</div>
                 </div>
               </div>
               <h1 data-i18n="hero.title">JavaScript の構文のまま、ネイティブへ。</h1>
@@ -102,16 +102,16 @@
 
           <div class="metrics-grid">
             <div class="metric-card">
-              <div class="metric-value accent">6 / 6</div>
-              <div class="metric-label" data-i18n="metric.rust">rustc -O を全種目で上回る</div>
+              <div class="metric-value accent">LLVM 18</div>
+              <div class="metric-label" data-i18n="metric.aot">ネイティブ AOT &amp; Wasm32</div>
             </div>
             <div class="metric-card">
-              <div class="metric-value">21.35×</div>
-              <div class="metric-label" data-i18n="metric.fib">fib(38) 対 Rust 速度比</div>
+              <div class="metric-value">98.1 KB</div>
+              <div class="metric-label" data-i18n="metric.size">hello stripped（非 strip 111.2 KB）</div>
             </div>
             <div class="metric-card">
-              <div class="metric-value">90.2 KB</div>
-              <div class="metric-label" data-i18n="metric.size">hello バイナリ（stripped）</div>
+              <div class="metric-value">87 / 87</div>
+              <div class="metric-label" data-i18n="metric.tests">言語テスト &amp; 固定点セルフホスト</div>
             </div>
             <div class="metric-card">
               <div class="metric-value">0</div>
@@ -195,8 +195,8 @@
       <section class="section section-alt">
         <div class="container">
           <div class="section-head">
-            <h2 data-i18n="homeBench.title">Linux x64 ベンチマーク（v1.3.0）</h2>
-            <p data-i18n="homeBench.desc">ウォームアップ後 9 ラウンド交互計測の中央値。全 6 項目で標準出力の完全一致を確認済み。</p>
+            <h2 data-i18n="homeBench.title">Linux x64 マイクロベンチマーク再監査（v1.3.0 / v1.3.1）</h2>
+            <p data-i18n="homeBench.desc">5 つの小さなマイクロベンチマーク＋起動時間・サイズの 9 ラウンド交互計測（中央値 ± 標準偏差）。あらゆる処理で Rust/C を上回るという主張ではありません。</p>
           </div>
           <div id="home-bench-bars" class="bench-bars"></div>
           <div style="margin-top: 22px;">
@@ -334,8 +334,8 @@
     <div id="view-benchmarks" class="view">
       <div class="page-header">
         <div class="container">
-          <h1 data-i18n="bench.title">ベンチマーク（v1.3.0）</h1>
-          <p data-i18n="bench.subtitle">Linux x64（Ubuntu 24.04 VM）上で ErisScript v1.3.0（--release）・Rust（rustc -O）・C（clang-18 -O2）を 9 ラウンド交互計測した中央値。</p>
+          <h1 data-i18n="bench.title">マイクロベンチマーク再監査（v1.3.0 / v1.3.1）</h1>
+          <p data-i18n="bench.subtitle">Linux x64（Ubuntu 24.04 VM）上で 5 つの小さなマイクロベンチマーク＋起動時間・サイズを 9 ラウンド交互計測した中央値 ± 標準偏差（min–max）です。あらゆる処理で Rust / C を上回るという主張ではありません。</p>
         </div>
       </div>
 
@@ -343,26 +343,29 @@
         <div class="container">
           <div id="full-bench-bars" class="bench-bars" style="margin-bottom: 36px;"></div>
 
-          <h2 style="margin: 0 0 14px;" data-i18n="bench.tableTitle">詳細データ</h2>
+          <h2 style="margin: 0 0 14px;" data-i18n="bench.tableTitle">詳細データ（9 ラウンド交互計測）</h2>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
                   <th data-i18n="th.bench">ベンチマーク</th>
-                  <th class="num">ErisScript (min)</th>
+                  <th class="num">ErisScript med ± sd (min–max)</th>
                   <th class="num">Rust (-O)</th>
                   <th class="num">C (clang-18 -O2)</th>
                   <th class="num" data-i18n="th.vsRust">Rust 比</th>
                   <th class="num" data-i18n="th.vsC">C 比</th>
                   <th class="num" data-i18n="th.compile">コンパイル</th>
-                  <th class="num" data-i18n="th.size">サイズ</th>
+                  <th class="num" data-i18n="th.size">非 strip / strip</th>
                 </tr>
               </thead>
               <tbody id="bench-tbody"></tbody>
             </table>
           </div>
-          <p style="margin-top: 14px; font-size: 0.85rem; color: var(--muted);">
-            <span data-i18n="bench.note">完全な計測ログ・最適化内容・過去バージョンの記録は</span>
+
+          <div id="bench-audit-notes" class="audit-notes"></div>
+
+          <p style="margin-top: 20px; font-size: 0.85rem; color: var(--muted);">
+            <span data-i18n="bench.note">完全な計測ログ・objdump -d 抜粋・過去バージョンの記録は</span>
             <a href="https://github.com/ErisScript/erisscript/blob/main/BENCH_ja.md" target="_blank" rel="noreferrer" style="color: var(--accent-text);">BENCH_ja.md</a> /
             <a href="https://github.com/ErisScript/erisscript/blob/main/BENCH.md" target="_blank" rel="noreferrer" style="color: var(--accent-text);">BENCH.md</a>
             <span data-i18n="bench.noteEnd">を参照してください。</span>
@@ -401,7 +404,7 @@
     <div class="container footer-inner">
       <div style="display: flex; align-items: center; gap: 10px;">
         <img src="assets/erisscript-icon.svg" alt="" width="22" height="22" style="border-radius: 5px;" />
-        <span><strong>ErisScript</strong> · v1.3.0 · Self-hosted AOT Language</span>
+        <span><strong>ErisScript</strong> · v1.3.1 · Self-hosted AOT Language</span>
       </div>
       <div class="footer-links">
         <a href="#docs" data-route="docs" data-i18n="nav.docs">ドキュメント</a>

@@ -680,13 +680,64 @@ main {
 }
 
 .bench-speedup {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 700;
   color: var(--ok);
   background: var(--ok-soft);
-  padding: 2px 9px;
+  padding: 2px 10px;
   border-radius: 999px;
   font-family: var(--font-mono);
+}
+
+.bench-speedup.info {
+  color: #60a5fa;
+  background: rgba(59, 130, 246, 0.14);
+}
+
+.bench-speedup.tie {
+  color: var(--text-secondary);
+  background: rgba(148, 163, 184, 0.16);
+}
+
+.bench-speedup.warn {
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.14);
+}
+
+.audit-notes {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.audit-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+
+.audit-card h3 {
+  margin: 0 0 6px;
+  font-size: 0.94rem;
+  letter-spacing: -0.01em;
+}
+
+.audit-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.audit-card code {
+  font-size: 0.8em;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 1px 5px;
+  border-radius: 4px;
+  color: var(--text-secondary);
 }
 
 .bar-group {
