@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 2,
+  "count": 3,
   "packages": [
     {
       "name": "eris-wgpu",
@@ -44,6 +44,29 @@
       "latest": "0.2.1",
       "versionCount": 3,
       "path": "packages/e/eriten.json"
+    },
+    {
+      "name": "wgpui-kit",
+      "description": "GPU-accelerated hybrid immediate/retained UI toolkit for ErisScript powered by eris-wgpu (WebGPU).",
+      "repository": "https://github.com/ErisScript/wgpui-kit",
+      "license": "MIT",
+      "authors": [
+        "ErisScript Organization"
+      ],
+      "keywords": [
+        "ui",
+        "gui",
+        "wgpui",
+        "gpui",
+        "wgpu",
+        "eris-wgpu",
+        "jsx",
+        "components",
+        "webgpu"
+      ],
+      "latest": "0.1.0",
+      "versionCount": 1,
+      "path": "packages/w/wgpui-kit.json"
     }
   ]
 }
