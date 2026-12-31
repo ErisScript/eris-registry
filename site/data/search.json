@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "count": 3,
+  "count": 4,
   "items": [
+    {
+      "name": "eris-phaser",
+      "description": "Phaser 4-compatible 2D game engine for ErisScript powered by eris-wgpu (WebGPU).",
+      "repository": "https://github.com/ErisScript/eris-phaser",
+      "license": "MIT",
+      "authors": [
+        "ErisScript Organization"
+      ],
+      "keywords": [
+        "game",
+        "game-engine",
+        "phaser",
+        "phaser4",
+        "2d",
+        "wgpu",
+        "eris-wgpu",
+        "webgpu",
+        "physics",
+        "tilemap"
+      ],
+      "latest": "0.1.0",
+      "versions": {
+        "0.1.0": {
+          "tag": "v0.1.0",
+          "tarball": "https://github.com/ErisScript/eris-phaser/archive/refs/tags/v0.1.0.tar.gz",
+          "sha256": "979b17298f8eb55d21961029417fecb541347e05d8eb84b5bfb4913d8f47bfca",
+          "eris": ">=1.3.3"
+        }
+      }
+    },
     {
       "name": "eris-wgpu",
       "description": "WebGPU (wgpu-native) 2D GPU rendering library for ErisScript.",
