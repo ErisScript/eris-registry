@@ -22,8 +22,8 @@
         "physics",
         "tilemap"
       ],
-      "latest": "0.2.0",
-      "versionCount": 2,
+      "latest": "0.3.0",
+      "versionCount": 3,
       "path": "packages/e/eris-phaser.json"
     },
     {
@@ -42,8 +42,8 @@
         "gpu",
         "rendering"
       ],
-      "latest": "0.3.0",
-      "versionCount": 3,
+      "latest": "0.4.0",
+      "versionCount": 4,
       "path": "packages/e/eris-wgpu.json"
     },
     {
@@ -65,8 +65,8 @@
         "vector",
         "audio"
       ],
-      "latest": "0.2.1",
-      "versionCount": 3,
+      "latest": "0.3.0",
+      "versionCount": 4,
       "path": "packages/e/eriten.json"
     },
     {
@@ -88,8 +88,8 @@
         "components",
         "webgpu"
       ],
-      "latest": "0.1.0",
-      "versionCount": 1,
+      "latest": "0.2.0",
+      "versionCount": 2,
       "path": "packages/w/wgpui-kit.json"
     }
   ]
