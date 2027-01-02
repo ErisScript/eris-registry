@@ -42,8 +42,8 @@
         "gpu",
         "rendering"
       ],
-      "latest": "0.4.0",
-      "versionCount": 4,
+      "latest": "0.8.0",
+      "versionCount": 5,
       "path": "packages/e/eris-wgpu.json"
     },
     {
