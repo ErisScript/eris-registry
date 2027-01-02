@@ -44,7 +44,7 @@
       "tag": "v0.8.0",
       "tarball": "https://github.com/ErisScript/eris-wgpu/archive/refs/tags/v0.8.0.tar.gz",
       "sha256": "3473b0be0f050ba2a51fe5c3183a4753bf9834ebe4e3ee5c0d400aeeb6d3f170",
-      "eris": ">=1.4.0"
+      "eris": ">=1.4.3"
     }
   }
 }
