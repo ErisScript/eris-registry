@@ -14,7 +14,7 @@
     "gpu",
     "rendering"
   ],
-  "latest": "0.4.0",
+  "latest": "0.8.0",
   "versions": {
     "0.1.0": {
       "tag": "v0.1.0",
@@ -38,6 +38,12 @@
       "tag": "v0.4.0",
       "tarball": "https://github.com/ErisScript/eris-wgpu/archive/refs/tags/v0.4.0.tar.gz",
       "sha256": "3e284ca027c0b6c975ba5448bae8dcb40dc5ac8cff2f7f53cf5d3840e6b37f36",
+      "eris": ">=1.4.3"
+    },
+    "0.8.0": {
+      "tag": "v0.8.0",
+      "tarball": "https://github.com/ErisScript/eris-wgpu/archive/refs/tags/v0.8.0.tar.gz",
+      "sha256": "3473b0be0f050ba2a51fe5c3183a4753bf9834ebe4e3ee5c0d400aeeb6d3f170",
       "eris": ">=1.4.3"
     }
   }
